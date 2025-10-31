@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ELnahas\\Desktop\\road map\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Graph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Graph.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Graph.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Graph.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Vertex.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Vertex.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Vertex.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Vertex.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Edge.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Edge.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|C:\\Users\\ELnahas\\Desktop\\road map\\Edge.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{14AE920F-C15A-47D9-B07F-1FB8D0E082A9}|road map.vcxproj|solutionrelative:Edge.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Source.cpp",
+              "RelativeDocumentMoniker": "Source.cpp",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Source.cpp",
+              "RelativeToolTip": "Source.cpp",
+              "ViewState": "AQIAABcAAABwmZmZmZknwMkAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-04T22:16:02.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Graph.cpp",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Graph.cpp",
+              "RelativeDocumentMoniker": "Graph.cpp",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Graph.cpp",
+              "RelativeToolTip": "Graph.cpp",
+              "ViewState": "AQIAACUBAAAAAAAAAAAAACgBAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-04T22:16:02.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Graph.h",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Graph.h",
+              "RelativeDocumentMoniker": "Graph.h",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Graph.h",
+              "RelativeToolTip": "Graph.h",
+              "ViewState": "AQIAABAAAAAAAAAAAAAmwBkAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-04T22:16:03.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vertex.cpp",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Vertex.cpp",
+              "RelativeDocumentMoniker": "Vertex.cpp",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Vertex.cpp",
+              "RelativeToolTip": "Vertex.cpp",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-04T22:16:03.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vertex.h",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Vertex.h",
+              "RelativeDocumentMoniker": "Vertex.h",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Vertex.h",
+              "RelativeToolTip": "Vertex.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-04T22:16:03.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edge.cpp",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Edge.cpp",
+              "RelativeDocumentMoniker": "Edge.cpp",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Edge.cpp",
+              "RelativeToolTip": "Edge.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-04T22:16:03.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edge.h",
+              "DocumentMoniker": "C:\\Users\\ELnahas\\Desktop\\road map\\Edge.h",
+              "RelativeDocumentMoniker": "Edge.h",
+              "ToolTip": "C:\\Users\\ELnahas\\Desktop\\road map\\Edge.h",
+              "RelativeToolTip": "Edge.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-04T22:16:03.261Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 77,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
