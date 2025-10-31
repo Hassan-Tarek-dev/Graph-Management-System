@@ -1,2 +1,0 @@
-D:\c++ visual project\road map\x64\Debug\road map.exe
-D:\downloads\road map(Abdo)\road map\x64\Debug\road map.exe

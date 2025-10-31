@@ -1,0 +1,27 @@
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.tlog
+
+# Other temp files
+*.vcxproj.user
+*.vcxproj.filters
+*.VC.db
+*.ipch
+*.idb
+
+# Optional
+*.dot
